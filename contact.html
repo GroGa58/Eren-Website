@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="contact.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@700&display=swap" rel="stylesheet">
+    <title>Contact — Eren</title>
+    <link rel="icon" type="image/png" href="Erenlogo.png">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="nav-brand">
+            <img src="Erenlogo.png" alt="Logo">
+        </a>
+        <ul class="nav-links">
+            <li><a href="projects.html" onclick="navigateTo(event, 'projects.html')">Projects</a></li>
+            <li><a href="teams.html">Teams</a></li>
+            <li><a href="aboutme.html">About Me</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a class="nav-button nav-primary" href="contact.html">Contact Me</a>
+        </div>
+    </nav>
+
+    <div class="language-selector">
+        <div class="toggle-wrapper">
+            <input type="checkbox" class="toggle-checkbox" id="langToggle">
+            <div class="toggle-container">
+                <div class="toggle-background"></div>
+                <div class="toggle-button"></div>
+            </div>
+            <div class="toggle-labels">
+                <span class="toggle-label-en">EN</span>
+                <span class="toggle-label-tr">TR</span>
+            </div>
+        </div>
+    </div>
+
+    <main class="contact-hero">
+        <h1 class="contact-title">Keep in Touch</h1>
+
+        <div class="contact-container">
+            <div class="contact-cards">
+                <div class="card">
+                    <a href="https://www.linkedin.com/in/abdullah-eren-%C5%9Fim%C5%9Fek-3b078334a/" target="_blank"
+                        class="card-inner">
+                        <img src="linkedin.png" alt="LinkedIn" class="card-icon">
+                        <span>LinkedIn</span>
+                    </a>
+                </div>
+                <div class="card">
+                    <a href="https://www.instagram.com/sadeceeren58/" target="_blank" class="card-inner">
+                        <img src="instagram.png" alt="Instagram" class="card-icon">
+                        <span>Instagram</span>
+                    </a>
+                </div>
+                <div class="card">
+                    <a href="https://github.com/GroGa58" target="_blank" class="card-inner">
+                        <img src="github.png" alt="GitHub" class="card-icon">
+                        <span>GitHub</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="contact-email">
+                <a href="mailto:abdullaherensimsek@gmail.com" class="email-inner">
+                    <img src="gmail.png" alt="Gmail" class="email-icon">
+                    abdullaherensimsek@gmail.com
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            document.body.classList.add('slide-in');
+
+            const toggle = document.getElementById('langToggle');
+            const navLinks = document.querySelectorAll('.nav-links a');
+            const contactBtn = document.querySelector('.nav-primary');
+            const title = document.querySelector('.contact-title');
+
+            const translations = {
+                en: {
+                    links: ['Projects', 'Teams', 'About Me'],
+                    contact: 'Contact Me',
+                    title: 'Keep in Touch'
+                },
+                tr: {
+                    links: ['Projeler', 'Ekipler', 'Hakkımda'],
+                    contact: 'İletişim',
+                    title: 'İletişime Geç'
+                }
+            };
+
+            toggle.addEventListener('change', () => {
+                const lang = toggle.checked ? 'tr' : 'en';
+                document.documentElement.lang = lang;
+                navLinks.forEach((a, i) => {
+                    a.textContent = translations[lang].links[i];
+                });
+                contactBtn.textContent = translations[lang].contact;
+                title.textContent = translations[lang].title;
+            });
+
+            document.querySelector('.contact-hero').addEventListener('mousemove', (e) => {
+                const rect = e.currentTarget.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                e.currentTarget.style.setProperty('--mouse-x', x + 'px');
+                e.currentTarget.style.setProperty('--mouse-y', y + 'px');
+            });
+        });
+
+        function navigateTo(e, url) {
+            e.preventDefault();
+            document.body.classList.remove('slide-in');
+            document.body.classList.add('slide-out');
+            setTimeout(() => {
+                window.location.href = url;
+            }, 500);
+        }
+    </script>
+
+</body>
+
+</html>

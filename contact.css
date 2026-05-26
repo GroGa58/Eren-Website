@@ -1,0 +1,237 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  background: black;
+}
+
+body {
+  background: black;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  font-family: 'DM Sans', sans-serif;
+  transform: translateY(100%);
+  transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  font-size: 20px;
+}
+
+body.slide-in {
+  transform: translateY(0);
+}
+
+body.slide-out {
+  transform: translateY(100%);
+}
+
+
+.contact-hero {
+  width: 100%;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  padding-top: 8vh;
+  position: relative;
+}
+
+.contact-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle, rgb(255, 255, 255) 1.4px, transparent 1px);
+  background-size: 30px 30px;
+  -webkit-mask-image: radial-gradient(circle 200px at var(--mouse-x, 50%) var(--mouse-y, 50%), black, transparent);
+  mask-image: radial-gradient(circle 200px at var(--mouse-x, 50%) var(--mouse-y, 50%), black, transparent);
+  z-index: 0;
+}
+
+.contact-hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: black;
+  z-index: 1;
+  opacity: 0.6;
+}
+
+.contact-title {
+  color: white;
+  font-size: 3rem;
+  font-weight: 700;
+  position: relative;
+  z-index: 2;
+}
+
+.contact-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  background: rgba(255, 255, 255, 0.096);
+  border: 1px solid rgba(255, 255, 255, 0.164);
+  border-radius: 2rem;
+  padding: 2.5rem 3rem;
+  position: relative;
+  z-index: 2;
+}
+
+.contact-cards {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.card {
+  width: 190px;
+  height: 254px;
+  border-radius: 1.5rem;
+  background-image: linear-gradient(163deg, #00ff75 0%, #3700ff 100%);
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card:hover {
+  box-shadow: 0px 0px 30px 1px rgba(0, 255, 117, 0.30);
+}
+
+.card-inner {
+  width: calc(100% - 4px);
+  height: calc(100% - 4px);
+  border-radius: calc(1.5rem - 2px);
+  background: #212121;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.9rem;
+  font-weight: 700;
+  transition: all 0.2s;
+}
+
+.card-inner:hover {
+  transform: scale(0.98);
+}
+
+.card-icon {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  background: transparent;
+}
+
+.contact-email {
+  width: auto;
+  border-radius: 1.5rem;
+  background-image: linear-gradient(163deg, #ea4335 0%, #fbbc05 100%);
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.contact-email:hover {
+  box-shadow: 0px 0px 30px 1px rgba(234, 67, 53, 0.40);
+}
+
+.email-inner {
+  width: calc(100% - 4px);
+  height: calc(100% - 4px);
+  margin: 2px;
+  border-radius: calc(1.5rem - 2px);
+  background: #212121;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.95rem;
+  font-weight: 700;
+  padding: 0.9rem 1.5rem;
+  transition: all 0.2s;
+}
+
+.email-inner:hover {
+  transform: scale(0.98);
+}
+
+.email-icon {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+
+}
+
+.card:nth-child(1) {
+  background-image: linear-gradient(163deg, #0077b5 0%, #00a0dc 100%);
+}
+
+.card:nth-child(1):hover {
+  box-shadow: 0px 0px 30px 1px rgba(0, 119, 181, 0.40);
+}
+
+.card:nth-child(2) {
+  background-image: linear-gradient(163deg, #e1306c 0%, #f77737 100%);
+}
+
+.card:nth-child(2):hover {
+  box-shadow: 0px 0px 30px 1px rgba(225, 48, 108, 0.40);
+}
+
+.card:nth-child(3) {
+  background-image: linear-gradient(163deg, #6e40c9 0%, #ffffff 100%);
+}
+
+.card:nth-child(3):hover {
+  box-shadow: 0px 0px 30px 1px rgba(110, 64, 201, 0.40);
+}
+
+@media (max-width: 768px) and (min-width: 481px) {
+  .language-selector {
+    top: auto !important;
+    bottom: 3rem !important;
+    right: 1.5rem !important;
+    left: auto !important;
+    transform: none !important;
+  }
+
+  .toggle-wrapper {
+    font-size: 1em;
+  }
+
+  .navbar {
+    width: 85vw;
+  }
+}
+
+@media (max-width: 480px) {
+  .language-selector {
+    top: auto !important;
+    bottom: 1.5rem !important;
+    right: 1.5rem !important;
+    left: auto !important;
+    transform: none !important;
+  }
+
+  .toggle-wrapper {
+    font-size: 1em;
+  }
+
+  .navbar {
+    width: 85vw;
+  }
+}

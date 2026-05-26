@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="aboutme.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@700&display=swap" rel="stylesheet">
+    <title>About Me — Eren</title>
+    <link rel="icon" type="image/png" href="Erenlogo.png">
+</head>
+
+<body>
+
+    <div class="language-selector">
+        <div class="toggle-wrapper">
+            <input type="checkbox" class="toggle-checkbox" id="langToggle">
+            <div class="toggle-container">
+                <div class="toggle-background"></div>
+                <div class="toggle-button"></div>
+            </div>
+            <div class="toggle-labels">
+                <span class="toggle-label-en">EN</span>
+                <span class="toggle-label-tr">TR</span>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <a href="index.html" class="nav-brand" onclick="navigateTo(event, 'index.html')">
+            <img src="Erenlogo.png" alt="Logo">
+        </a>
+        <ul class="nav-links">
+            <li><a href="projects.html" onclick="navigateTo(event, 'projects.html')">Projects</a></li>
+            <li><a href="teams.html" onclick="navigateTo(event, 'teams.html')">Teams</a></li>
+            <li><a href="aboutme.html" onclick="navigateTo(event, 'aboutme.html')">About Me</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a class="nav-button nav-primary" href="contact.html" onclick="navigateTo(event, 'contact.html')">Contact
+                Me</a>
+        </div>
+    </nav>
+
+    <main class="aboutme-hero">
+        <div class="aboutme-grid">
+
+            <div class="about-row">
+                <div class="about-text">
+                    <h2 class="about-title" data-en="Who Am I?" data-tr="Ben Kimim?">Who Am I?</h2>
+                    <p data-en="I’m Eren, a high school student passionate about embedded systems, PCB design, and hardware engineering. I enjoy building real-world projects using microcontrollers, custom electronics, and innovative technologies while constantly improving my technical skills through hands-on experience."
+                        data-tr="Ben Eren, gömülü sistemler, PCB tasarımı ve donanım mühendisliği konusunda tutkulu bir lise öğrencisiyim. Mikrodenetleyiciler, özel elektronikler ve yenilikçi teknolojiler kullanarak gerçek dünya projeleri geliştirmekten keyif alıyor ve teknik becerilerimi uygulamalı deneyimlerle sürekli geliştiriyorum.">
+                        I’m Eren, a high school student passionate about embedded systems, PCB design, and hardware
+                        engineering. I enjoy building real-world projects using microcontrollers, custom electronics,
+                        and innovative technologies while constantly improving my technical skills through hands-on
+                        experience.</p>
+                </div>
+                <div class="about-img">
+                    <img src="ESP32-2.png" alt="Eren">
+                </div>
+            </div>
+
+            <div class="section-title-wrapper">
+                <h2 class="section-title" data-en="What I Work With" data-tr="Nelerle Çalışıyorum">What I Work With</h2>
+            </div>
+
+            <div class="carousel-section">
+                <div class="wrapper">
+                    <div class="inner" style="--quantity: 10;">
+                        <div class="card" style="--index: 0;--color-card: 142, 249, 252;">
+                            <div class="img"></div>
+                            <div class="card-caption">
+                                <h4>Embedded Systems</h4>
+                            </div>
+                        </div>
+                        <div class="card" style="--index: 1;--color-card: 142, 252, 204;">
+                            <div class="img"></div>
+                            <div class="card-caption">
+                                <h4>STM32</h4>
+                            </div>
+                        </div>
+                        <div class="card" style="--index: 2;--color-card: 142, 252, 157;">
+                            <div class="img"></div>
+                            <div class="card-caption">
+                                <h4>ESP32</h4>
+                            </div>
+                        </div>
+                        <div class="card" style="--index: 3;--color-card: 215, 252, 142;">
+                            <div class="img"></div>
+                            <div class="card-caption">
+                                <h4>PCB Design</h4>
+                            </div>
+                        </div>
+                        <div class="card" style="--index: 4;--color-card: 252, 252, 142;">
+                            <div class="img"></div>
+                            <div class="card-caption">
+                                <h4>Sensors</h4>
+                            </div>
+                        </div>
+                        <div class="card" style="--index: 5;--color-card: 252, 208, 142;">
+                            <div class="img"></div>
+                            <div class="card-caption">
+                                <h4>LoRa</h4>
+                            </div>
+                        </div>
+                        <div class="card" style="--index: 6;--color-card: 252, 142, 142;">
+                            <div class="img"></div>
+                            <div class="card-caption">
+                                <h4>Raspberry Pi</h4>
+                            </div>
+                        </div>
+                        <div class="card" style="--index: 7;--color-card: 252, 142, 239;">
+                            <div class="img"></div>
+                            <div class="card-caption">
+                                <h4>EV Systems</h4>
+                            </div>
+                        </div>
+                        <div class="card" style="--index: 8;--color-card: 204, 142, 252;">
+                            <div class="img"></div>
+                            <div class="card-caption">
+                                <h4>Avionics</h4>
+                            </div>
+                        </div>
+                        <div class="card" style="--index: 9;--color-card: 142, 202, 252;">
+                            <div class="img"></div>
+                            <div class="card-caption">
+                                <h4>Fusion 360</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-title-wrapper">
+                <h2 class="section-title" data-en="What Drives Me" data-tr="Beni Motive Eden">What Drives Me</h2>
+            </div>
+
+            <div class="drives-cards">
+                <div class="drives-card">
+                    <h3 data-en="Building Real Systems" data-tr="Gerçek Sistemler Kurma">Building Real Systems</h3>
+                    <p data-en="I enjoy transforming ideas into working hardware through design, testing, and iteration."
+                        data-tr="Fikirleri tasarım, test ve yineleme yoluyla çalışan donanıma dönüştürmekten hoşlanıyorum.">
+                        I enjoy transforming ideas into working hardware through design, testing, and iteration.</p>
+                </div>
+                <div class="drives-card">
+                    <h3 data-en="Solving Technical Problems" data-tr="Teknik Sorunları Çözme">Solving Technical Problems
+                    </h3>
+                    <p data-en="Debugging circuits, optimizing systems, and finding efficient solutions is one of my favorite parts of engineering."
+                        data-tr="Devreleri hata ayıklamak, sistemleri optimize etmek ve verimli çözümler bulmak mühendisliğin en sevdiğim yönlerinden biridir.">
+                        Debugging circuits, optimizing systems, and finding efficient solutions is one of my favorite
+                        parts of engineering.</p>
+                </div>
+                <div class="drives-card">
+                    <h3 data-en="Continuous Learning" data-tr="Sürekli Öğrenme">Continuous Learning</h3>
+                    <p data-en="From embedded systems to electric vehicles, I’m always exploring new technologies and improving my skills through hands-on projects."
+                        data-tr="Gömülü sistemlerden elektrikli araçlara kadar her zaman yeni teknolojileri araştırıyor ve uygulamalı projelerle becerilerimi geliştiriyorum.">
+                        From embedded systems to electric vehicles, I’m always exploring new technologies and improving
+                        my skills through hands-on projects.</p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            document.body.classList.add('slide-in');
+
+            const toggle = document.getElementById('langToggle');
+            const navLinks = document.querySelectorAll('.nav-links a');
+            const contactBtn = document.querySelector('.nav-primary');
+
+            const translations = {
+                en: {
+                    links: ['Projects', 'Teams', 'About Me'],
+                    contact: 'Contact Me'
+                },
+                tr: {
+                    links: ['Projeler', 'Ekipler', 'Hakkımda'],
+                    contact: 'İletişim'
+                }
+            };
+
+            toggle.addEventListener('change', () => {
+                const lang = toggle.checked ? 'tr' : 'en';
+                document.documentElement.lang = lang;
+                navLinks.forEach((a, i) => {
+                    a.textContent = translations[lang].links[i];
+                });
+                contactBtn.textContent = translations[lang].contact;
+                document.querySelectorAll('[data-en][data-tr]').forEach(el => {
+                    el.textContent = el.dataset[lang];
+                });
+            });
+        });
+        document.addEventListener("mousemove", (e) => {
+            document.documentElement.style.setProperty("--mouse-x", e.clientX + "px");
+            document.documentElement.style.setProperty("--mouse-y", e.clientY + "px");
+        });
+
+        function navigateTo(e, url) {
+            e.preventDefault();
+            document.body.classList.remove('slide-in');
+            document.body.classList.add('slide-out');
+            setTimeout(() => {
+                window.location.href = url;
+            }, 500);
+        }
+    </script>
+
+</body>
+
+</html>

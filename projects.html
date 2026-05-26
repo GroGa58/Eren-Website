@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="projects.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@700&display=swap" rel="stylesheet">
+    <title>Projects — Eren</title>
+    <link rel="icon" type="image/png" href="Erenlogo.png">
+</head>
+
+<body>
+
+    <div class="language-selector">
+        <div class="toggle-wrapper">
+            <input type="checkbox" class="toggle-checkbox" id="langToggle">
+            <div class="toggle-container">
+                <div class="toggle-background"></div>
+                <div class="toggle-button"></div>
+            </div>
+            <div class="toggle-labels">
+                <span class="toggle-label-en">EN</span>
+                <span class="toggle-label-tr">TR</span>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <a href="index.html" class="nav-brand" onclick="navigateTo(event, 'index.html')">
+            <img src="Erenlogo.png" alt="Logo">
+        </a>
+        <ul class="nav-links">
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="teams.html">Teams</a></li>
+            <li><a href="aboutme.html">About Me</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a class="nav-button nav-primary" href="contact.html" onclick="navigateTo(event, 'contact.html')">Contact
+                Me</a>
+        </div>
+    </nav>
+
+    <main class="projects-hero">
+        <div class="projects-grid">
+
+            <div class="card-container">
+                <div class="card">
+                    <div class="img-content">
+                        <div class="loader"></div>
+                        <img src="ESP32-1.png" alt="Project 1" class="card-img">
+                    </div>
+                    <div class="content">
+                        <p class="heading" data-en="ESP32" data-tr="ESP32">ESP32</p>
+                        <p data-en="This is a custom ESP32-C3-WROOM-02 board designed by me in KiCad. The PCB was created for compact size."
+                            data-tr="KiCad'da tasarladığım özel bir ESP32-C3-WROOM-02 kartıdır. PCB kompakt boyut için oluşturuldu.">
+                            This is a custom ESP32-C3-WROOM-02 board designed by me in KiCad. The PCB was created for
+                            compact size.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-container">
+                <div class="card">
+                    <div class="img-content">
+                        <div class="loader"></div>
+                        <img src="ESP32-2.png" alt="Project 2" class="card-img">
+                    </div>
+                    <div class="content">
+                        <p class="heading" data-en="ESP32" data-tr="ESP32">ESP32</p>
+                        <p data-en="Front side view of the ESP32-C3-WROOM-02 PCB designed in KiCad."
+                            data-tr="KiCad'da tasarlanan ESP32-C3-WROOM-02 PCB'nin ön yüzü.">
+                            Front side view of the ESP32-C3-WROOM-02 PCB designed in KiCad.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-container">
+                <div class="card">
+                    <div class="img-content">
+                        <div class="loader"></div>
+                        <img src="ESP32-3.png" alt="Project 3" class="card-img">
+                    </div>
+                    <div class="content">
+                        <p class="heading" data-en="ESP32" data-tr="ESP32">ESP32</p>
+                        <p data-en="Back side view of the custom ESP32-C3-WROOM-02 PCB."
+                            data-tr="Özel ESP32-C3-WROOM-02 PCB'nin arka yüzü.">
+                            Back side view of the custom ESP32-C3-WROOM-02 PCB.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-container">
+                <div class="card">
+                    <div class="img-content">
+                        <div class="loader"></div>
+                        <img src="proje1.png" alt="Project 4" class="card-img">
+                    </div>
+                    <div class="content">
+                        <p class="heading" data-en="Macropad Prototype" data-tr="Macropad Prototipi">Macropad Prototype
+                        </p>
+                        <p data-en="Front view of the macropad prototype built on a perfboard, showing the button layout and circuit wiring."
+                            data-tr="Delikli board üzerine kurulan macropad prototipinin ön görünümü, buton yerleşimi ve devre bağlantıları görülmektedir.">
+                            Front view of the macropad prototype built on a perfboard, showing the button layout and
+                            circuit wiring.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-container">
+                <div class="card">
+                    <div class="img-content">
+                        <div class="loader"></div>
+                        <img src="proje2.png" alt="Project 5" class="card-img">
+                    </div>
+                    <div class="content">
+                        <p class="heading" data-en="Macropad Prototype" data-tr="Macropad Prototipi">Macropad Prototype
+                        </p>
+                        <p data-en="Back view of the perfboard showing solder joints and wiring layout."
+                            data-tr="Delikli boardun arka tarafında yapılan lehim ve bağlantı düzeni gösterilmektedir.">
+                            Back view of the perfboard showing solder joints and wiring layout.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-container">
+                <div class="card">
+                    <div class="img-content">
+                        <div class="loader"></div>
+                        <img src="proje3.png" alt="Project 6" class="card-img">
+                    </div>
+                    <div class="content">
+                        <p class="heading" data-en="Water Level Sensor" data-tr="Su Seviyesi Ölçer">Water Level Sensor
+                        </p>
+                        <p data-en="Front view of a simple water level sensing circuit built with a transistor and two wires on a PCB made using acid etching and ironing method."
+                            data-tr="Asit ve ütüleme yöntemi ile üretilmiş PCB üzerinde, iki kablo ve transistör kullanılarak yapılmış basit su seviyesi ölçüm devresinin ön yüzü.">
+                            Front view of a simple water
+                            level sensing circuit built with a transistor and two wires on a PCB made using acid etching
+                            and ironing method.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-container">
+                <div class="card">
+                    <div class="img-content">
+                        <div class="loader"></div>
+                        <img src="proje4.png" alt="Project 7" class="card-img">
+                    </div>
+                    <div class="content">
+                        <p class="heading" data-en="Water Level Sensor" data-tr="Su Seviyesi Ölçer">Water Level Sensor
+                        </p>
+                        <p data-en="Back view of a simple water level sensing circuit built with a transistor and two wires on a PCB made using acid etching and ironing method."
+                            data-tr="Asit ve ütüleme yöntemi ile üretilmiş PCB üzerinde, transistör ve iki kablo ile yapılan su seviyesi ölçüm devresinin arka yüzü.">
+                            Back view of a simple water level sensing circuit built with a transistor and two wires on a
+                            PCB made using acid etching and ironing method.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-container">
+                <div class="card">
+                    <div class="img-content">
+                        <div class="loader"></div>
+                        <img src="proje5.png" alt="Project 8" class="card-img">
+                    </div>
+                    <div class="content">
+                        <p class="heading" data-en="CD4017 Roulette" data-tr="CD4017 Rulet">CD4017 Roulette</p>
+                        <p data-en="Front view of a roulette circuit built with a CD4017 IC on a PCB produced using toner transfer and acid etching method."
+                            data-tr="Ütüleme ve asit yöntemi ile üretilmiş PCB üzerinde CD4017 entegresi kullanılarak yapılan rulet devresinin ön görünümü.">
+                            Front view of a roulette circuit built with a CD4017 IC on a PCB produced using toner
+                            transfer and acid etching method.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-container">
+                <div class="card">
+                    <div class="img-content">
+                        <div class="loader"></div>
+                        <img src="proje6.png" alt="Project 9" class="card-img">
+                    </div>
+                    <div class="content">
+                        <p class="heading" data-en="Macropad " data-tr="Macropad ">Macropad
+                        </p>
+                        <p data-en="Back view of Macropad V1 PCB, showing the revision stage where issues were identified and used to design V2."
+                            data-tr="Macropad V1 PCB’sinin arka yüzü, hataların tespit edildiği ve V2 tasarımına temel oluşturan versiyonu göstermektedir.">
+                            Back view of Macropad V1 PCB, showing the revision stage where issues were identified and
+                            used to design V2.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-container">
+                <div class="card">
+                    <div class="img-content">
+                        <div class="loader"></div>
+                        <img src="proje7.png" alt="Project 10" class="card-img">
+                    </div>
+                    <div class="content">
+                        <p class="heading" data-en="Macropad" data-tr="Macropad">Macropad</p>
+                        <p data-en="Front view of Macropad V1 PCB manufactured by JLCPCB, showing the initial design and component placement areas."
+                            data-tr="JLCPCB tarafından üretilen Macropad V1 PCB’sinin ön yüzü, tasarımın ilk versiyonunu ve montaj alanlarını göstermektedir.">
+                            Front view of Macropad V1 PCB manufactured by JLCPCB, showing the initial design and
+                            component placement areas.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-container">
+                <div class="card">
+                    <div class="img-content">
+                        <div class="loader"></div>
+                        <img src="proje8.png" alt="Project 11" class="card-img">
+                    </div>
+                    <div class="content">
+                        <p class="heading" data-en="Macropad V2 Design" data-tr="Macropad V2 Tasarım">Macropad V2 Design
+                        </p>
+                        <p data-en="Front view of the redesigned Macropad V2 PCB layout."
+                            data-tr="Yeniden tasarlanan Macropad V2 PCB ön tasarımı.">
+                            Front view of the redesigned Macropad V2 PCB layout.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-container">
+                <div class="card">
+                    <div class="img-content">
+                        <div class="loader"></div>
+                        <img src="proje9.png" alt="Project 12" class="card-img">
+                    </div>
+                    <div class="content">
+                        <p class="heading" data-en="Macropad V2 Design" data-tr="Macropad V2 Tasarım">Macropad V2 Design
+                        </p>
+                        <p data-en="Back view of the redesigned Macropad V2 PCB layout showing routing and connections."
+                            data-tr="Yeniden tasarlanan Macropad V2 PCB arka görünümü, hatlar ve bağlantılar.">
+                            Back view of the redesigned Macropad V2 PCB layout showing routing and connections.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <script>
+        document.querySelectorAll('.card').forEach(card => {
+            card.addEventListener('touchstart', (e) => {
+                e.preventDefault();
+                card.classList.add('active');
+            });
+            card.addEventListener('touchend', () => {
+                card.classList.remove('active');
+            });
+        });
+
+        document.addEventListener('DOMContentLoaded', () => {
+            document.body.classList.add('slide-in');
+
+            const toggle = document.getElementById('langToggle');
+            const navLinks = document.querySelectorAll('.nav-links a');
+            const contactBtn = document.querySelector('.nav-primary');
+
+            const translations = {
+                en: {
+                    links: ['Projects', 'Teams', 'About Me'],
+                    contact: 'Contact Me'
+                },
+                tr: {
+                    links: ['Projeler', 'Ekipler', 'Hakkımda'],
+                    contact: 'İletişim'
+                }
+            };
+
+            toggle.addEventListener('change', () => {
+                const lang = toggle.checked ? 'tr' : 'en';
+                document.documentElement.lang = lang;
+                navLinks.forEach((a, i) => {
+                    a.textContent = translations[lang].links[i];
+                });
+                contactBtn.textContent = translations[lang].contact;
+                document.querySelectorAll('[data-en][data-tr]').forEach(el => {
+                    el.textContent = el.dataset[lang];
+                });
+            });
+        });
+        document.addEventListener("mousemove", (e) => {
+            document.documentElement.style.setProperty("--mouse-x", e.clientX + "px");
+            document.documentElement.style.setProperty("--mouse-y", e.clientY + "px");
+        });
+        document.querySelectorAll('.card-img').forEach(img => {
+            img.addEventListener('load', () => {
+                const loader = img.previousElementSibling;
+                if (loader && loader.classList.contains('loader')) {
+                    loader.style.display = 'none';
+                }
+                img.style.opacity = '1';
+            });
+        });
+        function navigateTo(e, url) {
+            e.preventDefault();
+            document.body.classList.remove('slide-in');
+            document.body.classList.add('slide-out');
+            setTimeout(() => {
+                window.location.href = url;
+            }, 500);
+        }
+    </script>
+
+</body>
+
+</html>
